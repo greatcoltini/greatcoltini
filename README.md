@@ -1,8 +1,6 @@
-<p align="center">
-  <img src="assets/studio-animated.svg" alt="GreatColtini Industries — Worlds to explore. Systems to master. One more run." width="100%">
-</p>
+<p align="center"><img src="assets/c-character.svg" alt="Player profile: GreatColtini, AI Platform Engineer at Kinaxis" width="100%"></p>
 
-I work with **Kinaxis** on the **AI Platform team**. Outside work, I build games and mods as **GreatColtini Industries**.
+<p align="center">I work with <b>Kinaxis</b> on the <b>AI Platform team</b>. Outside work, I build games and mods as <b>GreatColtini Industries</b>.</p>
 
 <p align="center">
   <a href="https://store.steampowered.com/app/3629280/Lone_Survivors/"><img src="assets/nav-steam-games.svg" alt="Steam games" width="190" height="44"></a>
@@ -10,121 +8,67 @@ I work with **Kinaxis** on the **AI Platform team**. Outside work, I build games
   <a href="https://www.linkedin.com/in/colton-donkersgoed"><img src="assets/nav-linkedin.svg" alt="LinkedIn" width="166" height="44"></a>
 </p>
 
-![Gold divider](assets/gold-divider.svg)
+<img src="assets/label-inventory.svg" alt="Inventory" width="100%">
 
-## Skills & technology
+<img src="assets/c-inventory.svg" alt="Skills: Kubernetes, Azure, Google Cloud, Terraform, Databricks, Python, Go, TypeScript, Java, C#, JavaScript, GDScript, Godot, Unity, Unreal Engine" width="100%">
 
-**Cloud & infrastructure**
-
-![Kubernetes](assets/kubernetes.svg) ![Azure](assets/azure.svg) ![Google Cloud](assets/google-cloud.svg) ![Terraform](assets/terraform.svg)
-
-**Data platforms**
-
-![Databricks](assets/databricks.svg)
-
-**Languages**
-
-![Python](assets/python.svg) ![Go](assets/go.svg) ![TypeScript](assets/typescript.svg) ![Java](assets/java.svg) ![C sharp](assets/csharp.svg) ![JavaScript](assets/javascript.svg) ![GDScript](assets/gdscript.svg)
-
-**Game development & modding**
-
-![Godot](assets/godot.svg) ![Unity](assets/unity.svg) ![Unreal Engine](assets/unreal-engine.svg)
-
-<p align="center">
-  <img src="assets/section-divider.svg" alt="" width="100%">
-</p>
-
-## Games by GreatColtini Industries
-
-Building the next adventure. Play the last one today.
+<img src="assets/label-quests.svg" alt="Main quests" width="100%">
 
 <table>
 <tr>
-<td colspan="2" valign="top">
-<a href="https://store.steampowered.com/app/4990780/Kingdom_TD_Draft_Your_Demise/"><img src="assets/kingdom-td-carousel.gif" alt="Kingdom TD Steam screenshot carousel with 3D card flips" width="100%"></a>
-<p><sub><strong>IN DEVELOPMENT · GODOT · TOWER DEFENSE + CARD DRAFT</strong></sub></p>
+<td width="50%" valign="top">
+<a href="https://store.steampowered.com/app/4990780/Kingdom_TD_Draft_Your_Demise/"><img src="assets/kingdom-td-carousel.gif" alt="Kingdom TD: Draft Your Demise" width="100%"></a>
+<p><sub><b>◆ ACTIVE QUEST · GODOT · TOWER DEFENSE + CARD DRAFT</b></sub></p>
 <h3>Kingdom TD: Draft Your Demise</h3>
 <p>Draft your enemies. Build your defenses. Decide what comes down the path.</p>
-<p><strong><a href="https://store.steampowered.com/app/4990780/Kingdom_TD_Draft_Your_Demise/">Explore on Steam →</a></strong></p>
+<p><b><a href="https://store.steampowered.com/app/4990780/Kingdom_TD_Draft_Your_Demise/">Explore on Steam →</a></b></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/c-quest-spin-and-delve.svg" alt="Spin &amp; Delve" width="100%">
+<p><sub><b>◆ ACTIVE QUEST · IDLE DUNGEON CRAWLER</b></sub></p>
+<h3>Spin &amp; Delve</h3>
+<p>Pull the lever. A 3×3 slot machine deals your gear, then your hero fights down the dungeon alone.</p>
+<p><sub>Steam page coming soon</sub></p>
 </td>
 </tr>
 <tr>
-<td width="36%" valign="middle">
-<a href="https://store.steampowered.com/app/3629280/Lone_Survivors/"><img src="assets/lone-survivors-carousel.gif" alt="Lone Survivors Steam image carousel with 3D card flips" width="100%"></a>
+<td width="50%" valign="top">
+<a href="https://store.steampowered.com/app/5462010/The_Last_Dry_House/"><img src="assets/c-quest-last-dry-house.svg" alt="The Last Dry House" width="100%"></a>
+<p><sub><b>◆ ACTIVE QUEST · GODOT · PS1-STYLE HORROR</b></sub></p>
+<h3>The Last Dry House</h3>
+<p>The dam failed. Strangers climb out of the floodwater and knock. Talk to them in your own words, then decide who gets in.</p>
+<p><b><a href="https://store.steampowered.com/app/5462010/The_Last_Dry_House/">Wishlist on Steam →</a></b></p>
 </td>
-<td width="64%" valign="middle">
-<p><sub><strong>RELEASED · GODOT · SURVIVORS-LIKE</strong></sub></p>
+<td width="50%" valign="top">
+<a href="https://store.steampowered.com/app/3629280/Lone_Survivors/"><img src="assets/lone-survivors-carousel.gif" alt="Lone Survivors" width="100%"></a>
+<p><sub><b>✓ COMPLETED · GODOT · SURVIVORS-LIKE</b></sub></p>
 <h3>Lone Survivors</h3>
 <p>Survive the horde with weapon synergies, distinct classes, and one more run.</p>
-<p><strong><a href="https://store.steampowered.com/app/3629280/Lone_Survivors/">Play on Steam →</a></strong></p>
+<p><b><a href="https://store.steampowered.com/app/3629280/Lone_Survivors/">Play on Steam →</a></b></p>
 </td>
 </tr>
 </table>
 
-<p align="center">
-  <img src="assets/section-divider.svg" alt="" width="100%">
-</p>
+<img src="assets/label-achievements.svg" alt="Achievements" width="100%">
 
-## Mods & external projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3759385002"><img src="assets/mcjannek.jpg" alt="McJannek Station original Workshop artwork" width="100%"></a>
-<h3>McJannek Station — R.E.P.O</h3>
-<p><strong>240,000+ Workshop subscribers</strong></p>
-<p>My R.E.P.O-inspired map for MECCHA CHAMELEON.</p>
-<p><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3759385002">View on Steam Workshop →</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://www.raftmodding.com/mods/shark-meat-from-shark-head"><img src="assets/raft-recipe.svg" alt="Raft recipe: one shark head becomes one piece of shark meat" width="100%"></a>
-<h3>Shark Meat From Shark Head</h3>
-<p><strong>Raft · Utility mod</strong></p>
-<p>Turn spare shark heads into food with a simple crafting recipe.</p>
-<p><a href="https://www.raftmodding.com/mods/shark-meat-from-shark-head">View on RaftModding →</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://valheim.hexium.gg/mods/GreatColtini/CloserMiniBiomes"><img src="assets/closer-mini-biomes.png" alt="CloserMiniBiomes artwork" width="100%"></a>
-<h3>CloserMiniBiomes</h3>
-<p><strong>Valheim · World generation</strong></p>
-<p>Bring Valheim's alternative mini-biomes closer to the world spawn.</p>
-<p><a href="https://valheim.hexium.gg/mods/GreatColtini/CloserMiniBiomes">View on Hexium →</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://thunderstore.io/c/repo/p/GreatColtini/MinecraftAdditions/"><img src="assets/minecraft-additions.png" alt="Minecraft Additions Enderman artwork" width="100%"></a>
-<h3>Minecraft Additions</h3>
-<p><strong>R.E.P.O. · Monsters &amp; valuables</strong></p>
-<p>Bring the Enderman, diamonds, Nether Stars, and TNT into R.E.P.O.</p>
-<p><a href="https://thunderstore.io/c/repo/p/GreatColtini/MinecraftAdditions/">View on Thunderstore →</a> · <sub>Legacy mod</sub></p>
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3732508344"><img src="assets/necesse-power.png" alt="Necesse Power original Workshop artwork" width="320"></a>
-<h3>Necesse Power</h3>
-<p><strong>Necesse · Power networks &amp; automation</strong></p>
-<p>Build a power grid with generators, batteries, towers, and automated mining.</p>
-<p><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3732508344">View on Steam Workshop →</a></p>
-</td>
-</tr>
-</table>
-
-### Other projects
-
-[Surviving the Wilds](https://github.com/greatcoltini/game_website) · [Finance](https://github.com/greatcoltini/finance)
+<p align="center"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3759385002"><img src="assets/c-ach-mcj.svg" alt="McJannek Station, 240,000+ subscribers" width="100%"></a></p>
 
 <p align="center">
-  <img src="assets/section-divider.svg" alt="" width="100%">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3732508344"><img src="assets/c-ach-np.svg" alt="Necesse Power" width="49%"></a>
+  <a href="https://valheim.hexium.gg/mods/GreatColtini/CloserMiniBiomes"><img src="assets/c-ach-cmb.svg" alt="CloserMiniBiomes" width="49%"></a>
 </p>
 
-## GitHub activity
+<p align="center">
+  <a href="https://thunderstore.io/c/repo/p/GreatColtini/MinecraftAdditions/"><img src="assets/c-ach-mca.svg" alt="Minecraft Additions" width="49%"></a>
+  <a href="https://www.raftmodding.com/mods/shark-meat-from-shark-head"><img src="assets/c-ach-raft.svg" alt="Shark Meat From Shark Head" width="49%"></a>
+</p>
+
+<sub>Side quests: [Surviving the Wilds](https://github.com/greatcoltini/game_website) · [Finance](https://github.com/greatcoltini/finance)</sub>
+
+<img src="assets/label-questlog.svg" alt="Quest log" width="100%">
 
 ![My GitHub contribution snake](assets/contribution-snake.svg)
 
 <sub>Built from my personal and work (<a href="https://github.com/cdonkersgoedkxs">cdonkersgoedkxs</a>) GitHub contributions, updated daily.</sub>
 
----
-
-**Colton Donkersgoed · GreatColtini Industries**
+<p align="center"><sub>Colton Donkersgoed · GreatColtini Industries</sub></p>
